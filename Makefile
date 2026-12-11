@@ -7,7 +7,7 @@ RUN_BASH = docker run --rm --entrypoint /bin/bash $(IMAGE) -lc
 export INPUT OUTPUT
 
 # Lint tool pins (single source of truth; CI calls these targets too).
-HADOLINT_IMAGE := hadolint/hadolint:v2.15.1@sha256:32dac94127fd60b7b7e3fbfc65e1383b9b5e25c9bfd7b8536de7a539fe68a12d
+HADOLINT_IMAGE := hadolint/hadolint:v2.16.1@sha256:e34c5043282e5d76212d5aff8e0cf002fb9348d6ccf19bd487b4a4675a16ff6d
 DOCKLE_IMAGE := goodwithtech/dockle:v0.4.15@sha256:eade932f793742de0aa8755406c7677cd7696f8675b6180926f7eeffa7abe6b9
 
 # Default target

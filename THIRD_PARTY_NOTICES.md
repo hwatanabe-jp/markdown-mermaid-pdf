@@ -200,16 +200,14 @@ docker run --rm --entrypoint cat markdown-mermaid-pdf:latest /usr/share/doc/font
 
 ---
 
-The repository lockfile pins the complete npm dependency tree. The November 2026 refresh
-updates [Puppeteer to 25.17.0](https://github.com/puppeteer/puppeteer/releases/tag/puppeteer-v25.17.0),
-brace-expansion to 1.1.22, ws to 8.22.2, and transitive dependencies, including
-Cytoscape 3.35.0, D3 7.9.2, and @puppeteer/browsers 3.2.7. The package set and
-license metadata are unchanged. Mermaid remains on 10.9.8 with its declared
-KaTeX 0.16.x dependency range; upgrades outside those ranges require separate
-rendering compatibility verification. The npm audit still reports the low-severity
-[KaTeX advisory GHSA-238p-pmpm-9mq7](https://github.com/advisories/GHSA-238p-pmpm-9mq7)
-and affected dependents; its fix is outside that KaTeX range. No new runtime
-package is required for document-set generation; it uses Node.js built-in modules.
+The December 2026 lockfile update includes DOMPurify 3.5.1, Puppeteer 25.19.0,
+and ws 8.23.2. All 206 npm packages retain their prior license metadata.
+Document-set generation uses Node.js built-in modules.
+
+Two npm advisories have fixes outside the ranges declared by their dependents.
+Mermaid 10.9.8 requires KaTeX 0.16.x, and imgur 0.3.2 requires glob 7.x.
+See the [KaTeX advisory (low)](https://github.com/advisories/GHSA-238p-pmpm-9mq7)
+and the [glob advisory (moderate)](https://github.com/advisories/GHSA-c6wh-w8c3-cv3g).
 
 ## Updating This Notice
 
@@ -228,6 +226,6 @@ If you have questions about licensing or notice an inaccuracy, please open an is
 
 ---
 
-**Last Updated**: 2026-11-12
+**Last Updated**: 2026-12-11
 
 **Note**: This notice is informational and does not constitute legal advice.
